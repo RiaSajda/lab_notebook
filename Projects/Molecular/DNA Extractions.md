@@ -419,3 +419,62 @@ UV Sterilize
 
 Qubit tubes --> 16
 Incubate 75µL x # of samples of elution buffer -- > 1050 µL
+
+
+# 21st December
+## Samples
+- 5 coral samples and 1 negative
+- From Omega Bio-tek box, opened 06/26
+
+| Sample                   | Species | Year   | Status  | Starting_Weight | Date_Extracted | Raw_ng_ul     | Extracted_Location          | Notes          |
+| ------------------------ | ------- | ------ | ------- | --------------- | -------------- | ------------- | --------------------------- | -------------- |
+| 92022_PAN_BDT_T1_31_MCAV | MCAV    | 2022   | Healthy | 61.0            | 12_21_26       | 120           | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_38_SSID | SSID    | 2022   | Healthy | 49.4            | 12_21_26       | 51.2          | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_39_MCAV | MCAV    | 2022   | Healthy | 76.5            | 12_21_26       | 57.4          | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_40_MCAV | MCAV    | 2022   | Healthy | 70.7            | 12_21_26       | 29.0          | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_41_SSID | SSID    | 2022   | Healthy | 41.9            | 12_21_26       | 33.4          | Top shelf of penguin fridge |                |
+| Negative                 | ------  | ------ | ------  | ---------       | 12_21_26       | Range too low | Top shelf of penguin fridge | no coral added |
+
+## Notes 
+UV Sterilize 
+	- 2 x # of samples in 1.5 mL Lo-Bind Eppendorf tubes -->12
+	- 1 x # of samples in 2 mL cryovials -->6
+	- 1 x # of samples in Disruptor tubes -->6 
+	- 1 x # of samples in HiBind column plus collector tube --> 6
+	-  1.5 mL Eppendorf tubes (Elution buffer) --> 1
+	- Small Falcon Tube (Working solution) --> 1
+
+Qubit tubes --> 8
+Incubate 75µL x # of samples of elution buffer -- > 450 µL
+
+# 22nd December
+## Samples
+- 5 coral samples and 1 negative
+- From Omega Bio-tek box, opened 06/26
+
+| Sample                   | Species | Year   | Status  | Starting_Weight | Date_Extracted | Raw_ng_ul | Extracted_Location          | Notes          |
+| ------------------------ | ------- | ------ | ------- | --------------- | -------------- | --------- | --------------------------- | -------------- |
+| 92022_PAN_BDT_T1_43_ORBI |         | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_44_ORBI |         | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_46_ORBI |         | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_48_SSID |         | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_49_MCAV |         | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_50_SSID |         | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_51_SSID |         | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_52_MCAV |         | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_55_SSID |         | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_56_ORBI |         | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
+| 92022_PAN_BDT_T1_57_SSID |         | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
+| Negative                 | ------  | ------ | ------  | ---------       | 12_22_26       |           | Top shelf of penguin fridge | no coral added |
+
+## Notes 
+UV Sterilize 
+	- 2 x # of samples in 1.5 mL Lo-Bind Eppendorf tubes -->24
+	- 1 x # of samples in 2 mL cryovials -->12
+	- 1 x # of samples in Disruptor tubes -->12
+	- 1 x # of samples in HiBind column plus collector tube --> 12
+	-  1.5 mL Eppendorf tubes (Elution buffer) --> 1
+	- Small Falcon Tube (Working solution) --> 1
+
+Qubit tubes --> 14
+Incubate 75µL x # of samples of elution buffer -- > 900 µL
