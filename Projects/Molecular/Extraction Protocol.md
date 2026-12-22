@@ -51,8 +51,7 @@ _Do not shake the cHTR reagent bottle: this foams it up and barely does anything
     
 12.  Centrifuge at 10000 g/rpm for 2 minute at room temperature.
 
-*If the pellet has not fully settled out of the supernatant, you may recentrifuge at the same setting. **Be sure to balance out the centr
-ifuge if you are doing this!***
+*If the pellet has not fully settled out of the supernatant, you may recentrifuge at the same setting. **Be sure to balance out the centrifuge if you are doing this!***
 
 ### [](https://github.com/ThijsSt/SCTLD-metagenomes/blob/main/DNA_Extraction.md#binding)Binding
 
