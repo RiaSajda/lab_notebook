@@ -449,23 +449,23 @@ Incubate 75µL x # of samples of elution buffer -- > 450 µL
 
 # 22nd December
 ## Samples
-- 5 coral samples and 1 negative
+- 11 coral samples and 1 negative
 - From Omega Bio-tek box, opened 06/26
 
-| Sample                   | Species | Year   | Status  | Starting_Weight | Date_Extracted | Raw_ng_ul | Extracted_Location          | Notes          |
-| ------------------------ | ------- | ------ | ------- | --------------- | -------------- | --------- | --------------------------- | -------------- |
-| 92022_PAN_BDT_T1_43_ORBI | ORBI    | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
-| 92022_PAN_BDT_T1_44_ORBI | ORBI    | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
-| 92022_PAN_BDT_T1_46_ORBI | ORBI    | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
-| 92022_PAN_BDT_T1_48_SSID | SSID    | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
-| 92022_PAN_BDT_T1_49_MCAV | MCAV    | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
-| 92022_PAN_BDT_T1_50_SSID | SSID    | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
-| 92022_PAN_BDT_T1_51_SSID | SSID    | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
-| 92022_PAN_BDT_T1_52_MCAV | MCAV    | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
-| 92022_PAN_BDT_T1_55_SSID | SSID    | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
-| 92022_PAN_BDT_T1_56_ORBI | ORBI    | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
-| 92022_PAN_BDT_T1_57_SSID | SSID    | 2022   | Healthy |                 | 12_22_26       |           | Top shelf of penguin fridge |                |
-| Negative                 | ------  | ------ | ------  | ---------       | 12_22_26       |           | Top shelf of penguin fridge | no coral added |
+| Sample                   | Species | Year   | Status  | Starting_Weight | Date_Extracted | Raw_ng_ul     | Extracted_Location          | Notes                    |
+| ------------------------ | ------- | ------ | ------- | --------------- | -------------- | ------------- | --------------------------- | ------------------------ |
+| 92022_PAN_BDT_T1_43_ORBI | ORBI    | 2022   | Healthy | 79.7            | 12_22_26       | 35.6          | Top shelf of penguin fridge |                          |
+| 92022_PAN_BDT_T1_44_ORBI | ORBI    | 2022   | Healthy | 84.0            | 12_22_26       | 15.3          | Top shelf of penguin fridge |                          |
+| 92022_PAN_BDT_T1_46_ORBI | ORBI    | 2022   | Healthy | 55.8            | 12_22_26       | 12.6          | Top shelf of penguin fridge |                          |
+| 92022_PAN_BDT_T1_48_SSID | SSID    | 2022   | Healthy | 65.0            | 12_22_26       | 20.4          | Top shelf of penguin fridge |                          |
+| 92022_PAN_BDT_T1_49_MCAV | MCAV    | 2022   | Healthy | 73.3            | 12_22_26       | 31.6          | Top shelf of penguin fridge |                          |
+| 92022_PAN_BDT_T1_50_SSID | SSID    | 2022   | Healthy | 61.6            | 12_22_26       | 7.30          | Top shelf of penguin fridge |                          |
+| 92022_PAN_BDT_T1_51_SSID | SSID    | 2022   | Healthy | 28.8            | 12_22_26       | 3.96          | Top shelf of penguin fridge | almost no sample in tube |
+| 92022_PAN_BDT_T1_52_MCAV | MCAV    | 2022   | Healthy | 71.2            | 12_22_26       | 34.2          | Top shelf of penguin fridge |                          |
+| 92022_PAN_BDT_T1_55_SSID | SSID    | 2022   | Healthy | 99.3            | 12_22_26       | 25.8          | Top shelf of penguin fridge |                          |
+| 92022_PAN_BDT_T1_56_ORBI | ORBI    | 2022   | Healthy | 62.3            | 12_22_26       | 55.8          | Top shelf of penguin fridge |                          |
+| 92022_PAN_BDT_T1_57_SSID | SSID    | 2022   | Healthy | 121.5           | 12_22_26       | 32.8          | Top shelf of penguin fridge |                          |
+| Negative                 | ------  | ------ | ------  | ---------       | 12_22_26       | Range too low | Top shelf of penguin fridge | no coral added           |
 
 ## Notes 
 UV Sterilize 
