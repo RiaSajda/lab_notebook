@@ -478,3 +478,35 @@ UV Sterilize
 
 Qubit tubes --> 14
 Incubate 75µL x # of samples of elution buffer -- > 900 µL
+
+# 23rd December
+## Samples
+- 11 coral samples and 1 negative
+- From Omega Bio-tek box, opened 06/26
+
+| Sample   | Species | Year   | Status  | Starting_Weight | Date_Extracted | Raw_ng_ul | Extracted_Location          | Notes          |
+| -------- | ------- | ------ | ------- | --------------- | -------------- | --------- | --------------------------- | -------------- |
+|          |         | 2022   | Healthy |                 | 12_23_26       |           | Top shelf of penguin fridge |                |
+|          |         | 2022   | Healthy |                 | 12_23_26       |           | Top shelf of penguin fridge |                |
+|          |         | 2022   | Healthy |                 | 12_23_26       |           | Top shelf of penguin fridge |                |
+|          |         | 2022   | Healthy |                 | 12_23_26       |           | Top shelf of penguin fridge |                |
+|          |         | 2022   | Healthy |                 | 12_23_26       |           | Top shelf of penguin fridge |                |
+|          |         | 2022   | Healthy |                 | 12_23_26       |           | Top shelf of penguin fridge |                |
+|          |         | 2022   | Healthy |                 | 12_23_26       |           | Top shelf of penguin fridge |                |
+|          |         | 2022   | Healthy |                 | 12_23_26       |           | Top shelf of penguin fridge |                |
+|          |         | 2022   | Healthy |                 | 12_23_26       |           | Top shelf of penguin fridge |                |
+|          |         | 2022   | Healthy |                 | 12_23_26       |           | Top shelf of penguin fridge |                |
+|          |         | 2022   | Healthy |                 | 12_23_26       |           | Top shelf of penguin fridge |                |
+| Negative | ------  | ------ | ------  | ---------       | 12_23_26       |           | Top shelf of penguin fridge | no coral added |
+
+## Notes 
+UV Sterilize 
+	- 2 x # of samples in 1.5 mL Lo-Bind Eppendorf tubes -->24
+	- 1 x # of samples in 2 mL cryovials -->12
+	- 1 x # of samples in Disruptor tubes -->12
+	- 1 x # of samples in HiBind column plus collector tube --> 12
+	-  1.5 mL Eppendorf tubes (Elution buffer) --> 1
+	- Small Falcon Tube (Working solution) --> 1
+
+Qubit tubes --> 14
+Incubate 75µL x # of samples of elution buffer -- > 900 µL
