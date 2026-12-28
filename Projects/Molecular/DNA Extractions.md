@@ -560,12 +560,12 @@ Incubate 75µL x # of samples of elution buffer -- > 900 µL
 
 ## Notes 
 UV Sterilize 
-	- 2 x # of samples in 1.5 mL Lo-Bind Eppendorf tubes -->24
-	- 1 x # of samples in 2 mL cryovials -->12
-	- 1 x # of samples in Disruptor tubes -->12
-	- 1 x # of samples in HiBind column plus collector tube --> 12
+	- 2 x # of samples in 1.5 mL Lo-Bind Eppendorf tubes -->16
+	- 1 x # of samples in 2 mL cryovials -->8
+	- 1 x # of samples in Disruptor tubes -->8
+	- 1 x # of samples in HiBind column plus collector tube --> 8
 	-  1.5 mL Eppendorf tubes (Elution buffer) --> 1
 	- Small Falcon Tube (Working solution) --> 1
 
-Qubit tubes --> 14
-Incubate 75µL x # of samples of elution buffer -- > 900 µL
+Qubit tubes --> 10
+Incubate 75µL x # of samples of elution buffer -- > 600 µL
